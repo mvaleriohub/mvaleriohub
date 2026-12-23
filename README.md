@@ -5,27 +5,35 @@
   </picture>
 </p>
 
+<br>
+
 Sou **Miguel Valério**, desenvolvedor web. Crio sites e sistemas sob medida, da interface ao banco de dados.
 
 <p align="center"><img src="./divisor.svg" alt="" width="100%"></p>
 
-### Stack
+<img src="./titulo-stack.svg" alt="Stack" width="100%">
 
 `HTML` `CSS` `JavaScript` `Back-end` `Banco de dados`
 
-Estudando `Node.js` e `Express`.
+Estudando `Java` com `Spring Boot`.
 
-### O que desenvolvo
+<br>
+
+<img src="./titulo-servicos.svg" alt="O que desenvolvo" width="100%">
 
 - **Sites e landing pages** responsivos
 - **Sistemas web** com login, cadastros e agendamentos
 - **Painéis de gestão** para editar conteúdo sem mexer no código
 - **Publicação**: domínio, hospedagem e e-mail profissional
 
-### Projetos
+<br>
 
-- [**Trinca**](https://mvaleriohub.github.io/jogo-da-velha/): jogo da velha com identidade própria e modo contra IA
-- [**Monalisa**](https://github.com/mvaleriohub/projeto-monalisa): site institucional para freelancers de mídia
+<img src="./titulo-projetos.svg" alt="Projetos" width="100%">
+
+<a href="https://mvaleriohub.github.io/jogo-da-velha/"><img src="./card-trinca.svg" alt="Trinca: jogo da velha com identidade própria e modo contra IA" width="100%"></a>
+<a href="https://github.com/mvaleriohub/projeto-monalisa"><img src="./card-monalisa.svg" alt="Monalisa: site institucional para freelancers de mídia" width="100%"></a>
+
+<br>
 
 <p align="center"><img src="./divisor.svg" alt="" width="100%"></p>
 
