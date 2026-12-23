@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" alt="Miguel Valério, desenvolvedor web" width="100%">
+  <picture>
+    <source media="(max-width: 767px)" srcset="./banner-celular.svg">
+    <img src="./banner.svg" alt="Miguel Valério, desenvolvedor web" width="100%">
+  </picture>
 </p>
 
 ## 👽 Relatório da tripulação
@@ -29,5 +32,6 @@ Crio sites e sistemas, e escolho a tecnologia pelo que o projeto precisa.
 
 Tem um projeto em mente ou quer conversar sobre web? Mande um sinal.
 
-
-[Meu site](https://mvaleriohub.github.io)
+<!-- Coloque seus links e apague as marcas de comentário
+[Meu site](https://SEU-SITE) · [E-mail](mailto:SEU-EMAIL)
+-->
