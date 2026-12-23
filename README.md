@@ -5,33 +5,34 @@
   </picture>
 </p>
 
-## 👽 Relatório da tripulação
+Sou **Miguel Valério**, desenvolvedor web. Crio sites e sistemas sob medida, da interface ao banco de dados.
 
-Olá, terráqueo. Eu sou o Miguel, desenvolvedor e designer web de Rondônia, Brasil.
-Crio sites e sistemas, e escolho a tecnologia pelo que o projeto precisa.
+<p align="center"><img src="./divisor.svg" alt="" width="100%"></p>
 
-## 🛸 O que a nave faz
+### Stack
 
-| Missão | O que você recebe |
-| --- | --- |
-| Sites institucionais e landing pages | Seu negócio apresentado com clareza, no celular e no computador |
-| Sistemas web | Informações guardadas em banco de dados, em vez de planilhas e anotações soltas |
-| Área restrita | Acesso com login para quem precisa gerenciar o conteúdo |
-| Domínio, hospedagem e e-mail | Site no ar e e-mail profissional com o nome da empresa |
-| Manutenção | Ajustes e cuidados depois da entrega |
+`HTML` `CSS` `JavaScript` `Back-end` `Banco de dados`
 
-## ⚡ Arsenal
+Estudando `Node.js` e `Express`.
 
-![HTML](https://img.shields.io/badge/HTML-05070f?style=for-the-badge&logo=html5&logoColor=39ff14)
-![CSS](https://img.shields.io/badge/CSS-05070f?style=for-the-badge&logo=css&logoColor=39ff14)
-![JavaScript](https://img.shields.io/badge/JavaScript-05070f?style=for-the-badge&logo=javascript&logoColor=39ff14)
+### O que desenvolvo
 
-**Em estudo:** Node.js e Express.
+- **Sites e landing pages** responsivos
+- **Sistemas web** com login, cadastros e agendamentos
+- **Painéis de gestão** para editar conteúdo sem mexer no código
+- **Publicação**: domínio, hospedagem e e-mail profissional
 
-## 📡 Abrir canal
+### Projetos
 
-Tem um projeto em mente ou quer conversar sobre web? Mande um sinal.
+- [**Trinca**](https://mvaleriohub.github.io/jogo-da-velha/): jogo da velha com identidade própria e modo contra IA
+- [**Monalisa**](https://github.com/mvaleriohub/projeto-monalisa): site institucional para freelancers de mídia
 
-<!-- Coloque seus links e apague as marcas de comentário
-[Meu site](https://SEU-SITE) · [E-mail](mailto:SEU-EMAIL)
--->
+<p align="center"><img src="./divisor.svg" alt="" width="100%"></p>
+
+<p align="center">
+  <sub>
+    <a href="https://mvaleriohub.github.io">Site</a> &nbsp;·&nbsp;
+    <a href="https://instagram.com/miguelvaleri00">Instagram</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/5569999375311">WhatsApp</a>
+  </sub>
+</p>
