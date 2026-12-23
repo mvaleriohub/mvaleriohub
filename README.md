@@ -28,13 +28,6 @@ Estudando `Java` com `Spring Boot`.
 
 <br>
 
-<img src="./titulo-projetos.svg" alt="Projetos" width="380">
-
-<a href="https://mvaleriohub.github.io/jogo-da-velha/"><img src="./card-trinca.svg" alt="Trinca: jogo da velha com identidade própria e modo contra IA" width="480"></a>
-<a href="https://github.com/mvaleriohub/projeto-monalisa"><img src="./card-monalisa.svg" alt="Monalisa: site institucional para freelancers de mídia" width="480"></a>
-
-<br>
-
 <p align="center"><img src="./divisor.svg" alt="" width="100%"></p>
 
 <p align="center">
