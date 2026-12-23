@@ -11,7 +11,7 @@ Sou **Miguel Valério**, desenvolvedor web. Crio sites e sistemas sob medida, da
 
 <p align="center"><img src="./divisor.svg" alt="" width="100%"></p>
 
-<img src="./titulo-stack.svg" alt="Stack" width="100%">
+<img src="./titulo-stack.svg" alt="Stack" width="380">
 
 `HTML` `CSS` `JavaScript` `Back-end` `Banco de dados`
 
@@ -19,7 +19,7 @@ Estudando `Java` com `Spring Boot`.
 
 <br>
 
-<img src="./titulo-servicos.svg" alt="O que desenvolvo" width="100%">
+<img src="./titulo-servicos.svg" alt="O que desenvolvo" width="380">
 
 - **Sites e landing pages** responsivos
 - **Sistemas web** com login, cadastros e agendamentos
@@ -28,10 +28,10 @@ Estudando `Java` com `Spring Boot`.
 
 <br>
 
-<img src="./titulo-projetos.svg" alt="Projetos" width="100%">
+<img src="./titulo-projetos.svg" alt="Projetos" width="380">
 
-<a href="https://mvaleriohub.github.io/jogo-da-velha/"><img src="./card-trinca.svg" alt="Trinca: jogo da velha com identidade própria e modo contra IA" width="100%"></a>
-<a href="https://github.com/mvaleriohub/projeto-monalisa"><img src="./card-monalisa.svg" alt="Monalisa: site institucional para freelancers de mídia" width="100%"></a>
+<a href="https://mvaleriohub.github.io/jogo-da-velha/"><img src="./card-trinca.svg" alt="Trinca: jogo da velha com identidade própria e modo contra IA" width="480"></a>
+<a href="https://github.com/mvaleriohub/projeto-monalisa"><img src="./card-monalisa.svg" alt="Monalisa: site institucional para freelancers de mídia" width="480"></a>
 
 <br>
 
